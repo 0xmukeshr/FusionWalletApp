@@ -1,0 +1,53 @@
+[33mcommit a357bdeb66f69121a245fbb1fb6d8b05e6ffb2f3[m[33m ([m[1;36mHEAD -> [m[1;32mmain[m[33m)[m
+Author: 0xmukeshr <mukesh0x01@gmail.com>
+Date:   Sat Sep 27 16:11:45 2025 +0530
+
+    nameservice context - making names actually usable
+
+[33mcommit 833756882f33dba26296b225b255cdc6c2c331e7[m
+Author: 0xmukeshr <mukesh0x01@gmail.com>
+Date:   Sat Sep 27 16:08:34 2025 +0530
+
+    bridge context - cross chain
+
+[33mcommit dcaea977ac136d4c61a03783ae9279d681918c27[m
+Author: 0xmukeshr <mukesh0x01@gmail.com>
+Date:   Sat Sep 27 16:08:02 2025 +0530
+
+    cwallet state management is everything
+
+[33mcommit 65ccc1530d7b38f1b54e4c5847415c1d25a89856[m
+Author: 0xmukeshr <mukesh0x01@gmail.com>
+Date:   Sat Sep 27 16:07:08 2025 +0530
+
+    add typescript definition
+
+[33mcommit e292d748f3c94f10fe2f3cc0a2fb48eb4b87d7e7[m
+Author: 0xmukeshr <mukesh0x01@gmail.com>
+Date:   Sat Sep 27 16:06:33 2025 +0530
+
+    feat: main app component - lowkey the foundation fr
+
+[33mcommit 213ef067b5b000402a54d616cbdbf021407f5085[m
+Author: 0xmukeshr <mukesh0x01@gmail.com>
+Date:   Sat Sep 27 16:06:18 2025 +0530
+
+    add react setup and styles
+
+[33mcommit 2ffd87ebb2c2b8677952a0c560d4d8a0ef404485[m
+Author: 0xmukeshr <mukesh0x01@gmail.com>
+Date:   Sat Sep 27 16:05:38 2025 +0530
+
+    feat: add HTML entry point and extension manifest
+
+[33mcommit dd3465785865e7401495e12be5064bd258b7442d[m
+Author: 0xmukeshr <mukesh0x01@gmail.com>
+Date:   Sat Sep 27 16:03:56 2025 +0530
+
+    docs: add initial README with project overview
+
+[33mcommit d8504287659da18e371b167c996808f1d523dcea[m[33m ([m[1;31morigin/main[m[33m)[m
+Author: 0xmukeshr <mukesh0x01@gmail.com>
+Date:   Sat Sep 27 13:10:46 2025 +0530
+
+    initial commit

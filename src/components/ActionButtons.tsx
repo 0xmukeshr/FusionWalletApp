@@ -1,0 +1,69 @@
+import { Plus, History, TicketMinus } from 'lucide-react';
+import { useWallet } from '../context/WalletContext';
+import { motion } from 'framer-motion';
+import { useNavigate } from 'react-router-dom';
+
+export default function ActionButtons() {
+  const { addFunds } = useWallet();
+  const navigate =useNavigate()
+  const handleAddFunds = () => {
+    addFunds();
+  };
+  
+  const container = {
+    hidden: { opacity: 0 },
+    show: {
+      opacity: 1,
+      transition: {
+        staggerChildren: 0.1
+      }
+    }
+  };
+  
+  const item = {
+    hidden: { y: 20, opacity: 0 },
+    show: { y: 0, opacity: 1 }
+  };
+
+  return (
+    <motion.div 
+      className="grid grid-cols-3 gap-4"
+      variants={container}
+      initial="hidden"
+      animate="show"
+    >
+      <motion.button
+        variants={item}
+        className="flex flex-col items-center gap-2"
+        onClick={handleAddFunds}
+      >
+        <div className="flex h-12 w-12 items-center justify-center rounded-full bg-accent-eth/10">
+          <Plus size={20} className="text-accent-eth" />
+        </div>
+        <span className="text-xs text-neutral-300">Add funds</span>
+      </motion.button>
+      
+      <motion.button
+        variants={item}
+        className="flex flex-col items-center gap-2"
+        onClick={() => navigate('/dashboard/bridge')}
+      >
+        <div className="flex h-12 w-12 items-center justify-center rounded-full bg-accent-eth/10 hover:bg-accent-eth/30 transition-colors">
+          <TicketMinus size={20} className="text-accent-eth" />
+        </div>
+        <span className="text-xs text-neutral-300">Bridge</span>
+      </motion.button>
+      
+      <motion.button
+        variants={item}
+        className="flex flex-col items-center gap-2"
+        onClick={() => navigate('/dashboard/history')}
+      >
+        <div className="flex h-12 w-12 items-center justify-center rounded-full bg-accent-eth/10 hover:bg-accent-eth/30 transition-colors">
+          <History size={20} className="text-accent-eth" />
+        </div>
+        <span className="text-xs text-neutral-300">History</span>
+      </motion.button>
+    </motion.div>
+  );
+}
